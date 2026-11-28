@@ -77,12 +77,16 @@ jobs:
             -e 's|(spacing[[:space:]]+allm5[[:space:]]+allm5),obsm5(,m5fill)|\1\2|' \
             "$TECH"
 
-      # Workaround for analog rpm.1 false positives.
+      # Workaround for analog rpm.1/rpm.2 false positives: without maskhints, Magic
+      # derives RPM from the resistor bodies instead of the drawn rpm/urpm layer.
+      # rpm.2 spans two lines (backslash continuation), so comment out both.
       # See https://github.com/librelane/librelane/issues/928
       # and https://github.com/RTimothyEdwards/open_pdks/pull/504
-      - name: Disable rpm.1 check in sky130A.tech (false positives)
+      - name: Disable rpm.1 and rpm.2 checks in sky130A.tech (false positives)
         run: |
-          sed -i 's|^ cifwidth rpm_generate 1270 |# DISABLED for false positives: \0|' \
+          sed -i \
+            -e 's|^ cifwidth rpm_generate 1270 |# DISABLED for false positives: \0|' \
+            -e '/^ cifspacing rpm_generate rpm_generate 840 /{s|^|# DISABLED for false positives: |;n;s|^|# |}' \
             ${{ env.PDK_ROOT }}/sky130A/libs.tech/magic/sky130A.tech
 
       # Patch all digital projects to work around the poly density issue
