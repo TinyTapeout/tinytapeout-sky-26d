@@ -1,0 +1,2281 @@
+{
+  "version": 1,
+  "author": "Obed",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": -179.06,
+      "left": -104.89,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-clock-generator",
+      "id": "clock1",
+      "top": -278.4,
+      "left": -134.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "pwr2",
+      "top": -134.4,
+      "left": 2015.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr1",
+      "top": -229.64,
+      "left": -115.2,
+      "attrs": {}
+    },
+    {
+      "type": "board-tt-block-input",
+      "id": "ttin",
+      "top": -190.98,
+      "left": -4.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "ttout",
+      "top": -334.98,
+      "left": 1665.6,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": -336.84,
+      "left": 2001.88,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw2",
+      "top": -301.94,
+      "left": -35.3,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -354.6,
+      "left": -146,
+      "attrs": {
+        "color": "grey",
+        "label": "Step",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-vcc",
+      "id": "pwr3",
+      "top": -392.84,
+      "left": -86.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "gate3",
+      "top": 49.39,
+      "left": 1191.29,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mux-2",
+      "id": "mux1",
+      "top": -48,
+      "left": -57.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop2",
+      "top": -38.4,
+      "left": 86.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop3",
+      "top": -38.4,
+      "left": 201.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop4",
+      "top": -38.4,
+      "left": 316.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop5",
+      "top": -38.4,
+      "left": 432,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop6",
+      "top": -38.4,
+      "left": 662.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop7",
+      "top": -38.4,
+      "left": 547.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop8",
+      "top": -38.4,
+      "left": 768,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop9",
+      "top": -38.4,
+      "left": 873.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop10",
+      "top": -38.4,
+      "left": 979.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop11",
+      "top": -38.4,
+      "left": 1084.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop12",
+      "top": -38.4,
+      "left": 1190.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop13",
+      "top": -38.4,
+      "left": 1305.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop14",
+      "top": -38.4,
+      "left": 1420.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop15",
+      "top": -38.4,
+      "left": 1536,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop16",
+      "top": -38.4,
+      "left": 1651.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "gate7",
+      "top": 58.13,
+      "left": 1421.24,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-xor-2",
+      "id": "gate8",
+      "top": 67.36,
+      "left": 1545.07,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-flip-flop-d",
+      "id": "flipflop1",
+      "top": -38.4,
+      "left": 1766.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "gate1",
+      "top": 60.05,
+      "left": -126.43,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate2",
+      "top": 254.99,
+      "left": 199.31,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate4",
+      "top": 145.9,
+      "left": 243.25,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate5",
+      "top": 152.92,
+      "left": 476.21,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate6",
+      "top": 146.73,
+      "left": 699.99,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate9",
+      "top": 146.16,
+      "left": 909.22,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate10",
+      "top": 151.96,
+      "left": 1123.92,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate11",
+      "top": 160.74,
+      "left": 1344.41,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate12",
+      "top": 168.65,
+      "left": 1586.16,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate13",
+      "top": 174.98,
+      "left": 1821.08,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate14",
+      "top": 318.43,
+      "left": 201.56,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate15",
+      "top": 378.04,
+      "left": 199.99,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate16",
+      "top": 437,
+      "left": 200.04,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate17",
+      "top": 281.85,
+      "left": 70.65,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate19",
+      "top": 403.93,
+      "left": 72.9,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "gate20",
+      "top": 343.72,
+      "left": -24.27,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decL0",
+      "top": 0,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decH0",
+      "top": 270,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decL1",
+      "top": 60,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decH1",
+      "top": 330,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decL2",
+      "top": 120,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decH2",
+      "top": 390,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decL3",
+      "top": 180,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decH3",
+      "top": 450,
+      "left": 1990,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM0",
+      "top": 0,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM1",
+      "top": 55,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM2",
+      "top": 110,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM3",
+      "top": 165,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM4",
+      "top": 220,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM5",
+      "top": 275,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM6",
+      "top": 330,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM7",
+      "top": 385,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM9",
+      "top": 440,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM10",
+      "top": 495,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM11",
+      "top": 550,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM12",
+      "top": 605,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM13",
+      "top": 660,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM14",
+      "top": 715,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "decM15",
+      "top": 770,
+      "left": 2160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segA_or1",
+      "top": 0,
+      "left": 2350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segA_or2",
+      "top": 0,
+      "left": 2460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segA_or3",
+      "top": 0,
+      "left": 2570,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "segA_not",
+      "top": 0,
+      "left": 2680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segB_or1",
+      "top": 120,
+      "left": 2350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segB_or2",
+      "top": 120,
+      "left": 2460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segB_or3",
+      "top": 120,
+      "left": 2570,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segB_or4",
+      "top": 120,
+      "left": 2680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segB_or5",
+      "top": 120,
+      "left": 2790,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "segB_not",
+      "top": 120,
+      "left": 2900,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segC_or1",
+      "top": 240,
+      "left": 2350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segC_or2",
+      "top": 240,
+      "left": 2460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segC_or3",
+      "top": 240,
+      "left": 2570,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "segC_not",
+      "top": 240,
+      "left": 2680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segD_or1",
+      "top": 360,
+      "left": 2350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segD_or2",
+      "top": 360,
+      "left": 2460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segD_or3",
+      "top": 360,
+      "left": 2570,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segD_or4",
+      "top": 360,
+      "left": 2680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "segD_not",
+      "top": 360,
+      "left": 2790,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segE_or1",
+      "top": 480,
+      "left": 2350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segE_or2",
+      "top": 480,
+      "left": 2460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segE_or3",
+      "top": 480,
+      "left": 2570,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segE_or4",
+      "top": 480,
+      "left": 2680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segE_or5",
+      "top": 480,
+      "left": 2790,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "segE_not",
+      "top": 480,
+      "left": 2900,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segF_or1",
+      "top": 600,
+      "left": 2350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segF_or2",
+      "top": 600,
+      "left": 2460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segF_or3",
+      "top": 600,
+      "left": 2570,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segF_or4",
+      "top": 600,
+      "left": 2680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "segF_not",
+      "top": 600,
+      "left": 2790,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segG_or1",
+      "top": 720,
+      "left": 2350,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segG_or2",
+      "top": 720,
+      "left": 2460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "segG_or3",
+      "top": 720,
+      "left": 2570,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "segG_not",
+      "top": 720,
+      "left": 2680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "pwr4",
+      "top": -240,
+      "left": 1600,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "pwr1:VCC",
+      "sw1:8a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:7a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:6a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:5a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:4a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:1a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:2a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "pwr1:VCC",
+      "sw1:3a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttin:EXTIN1",
+      "sw1:2b",
+      "violet",
+      []
+    ],
+    [
+      "sw1:3b",
+      "ttin:EXTIN2",
+      "violet",
+      []
+    ],
+    [
+      "ttin:EXTIN3",
+      "sw1:4b",
+      "violet",
+      []
+    ],
+    [
+      "ttin:EXTIN4",
+      "sw1:5b",
+      "violet",
+      []
+    ],
+    [
+      "sw1:6b",
+      "ttin:EXTIN5",
+      "violet",
+      []
+    ],
+    [
+      "sw1:7b",
+      "ttin:EXTIN6",
+      "violet",
+      []
+    ],
+    [
+      "sw1:8b",
+      "ttin:EXTIN7",
+      "violet",
+      []
+    ],
+    [
+      "ttout:EXTOUT0",
+      "sevseg1:A",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT1",
+      "sevseg1:B",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT2",
+      "sevseg1:C",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT3",
+      "sevseg1:D",
+      "green",
+      []
+    ],
+    [
+      "sevseg1:E",
+      "ttout:EXTOUT4",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT5",
+      "sevseg1:F",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT6",
+      "sevseg1:G",
+      "green",
+      []
+    ],
+    [
+      "ttout:EXTOUT7",
+      "sevseg1:DP",
+      "green",
+      []
+    ],
+    [
+      "pwr2:GND",
+      "sevseg1:COM.1",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw2:2",
+      "ttin:EXTCLK",
+      "green",
+      []
+    ],
+    [
+      "sw2:1",
+      "clock1:CLK",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw2:3",
+      "sw1:1b",
+      "violet",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn1:2.r",
+      "sw2:3",
+      "orange",
+      [
+        "h90.6",
+        "v49.8"
+      ]
+    ],
+    [
+      "pwr3:VCC",
+      "btn1:1.r",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop2:CLK",
+      "flipflop3:CLK",
+      "green",
+      [
+        "h-2.56",
+        "v38.4",
+        "h117.76"
+      ]
+    ],
+    [
+      "flipflop3:CLK",
+      "flipflop4:CLK",
+      "green",
+      [
+        "v38.4",
+        "h115.2"
+      ]
+    ],
+    [
+      "flipflop4:CLK",
+      "flipflop5:CLK",
+      "green",
+      [
+        "v38.4",
+        "h115.2"
+      ]
+    ],
+    [
+      "flipflop5:CLK",
+      "flipflop7:CLK",
+      "green",
+      [
+        "v38.44",
+        "h115.2"
+      ]
+    ],
+    [
+      "flipflop5:Q",
+      "flipflop7:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop7:Q",
+      "flipflop6:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop7:CLK",
+      "flipflop6:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h67.2"
+      ]
+    ],
+    [
+      "flipflop6:Q",
+      "flipflop8:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop6:CLK",
+      "flipflop8:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h76.8"
+      ]
+    ],
+    [
+      "flipflop8:Q",
+      "flipflop9:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop8:CLK",
+      "flipflop9:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h67.2"
+      ]
+    ],
+    [
+      "flipflop9:Q",
+      "flipflop10:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop9:CLK",
+      "flipflop10:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h57.6"
+      ]
+    ],
+    [
+      "flipflop10:Q",
+      "flipflop11:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop10:CLK",
+      "flipflop11:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h76.8"
+      ]
+    ],
+    [
+      "flipflop11:Q",
+      "flipflop12:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop11:CLK",
+      "flipflop12:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h105.6"
+      ]
+    ],
+    [
+      "flipflop12:Q",
+      "flipflop13:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop12:CLK",
+      "flipflop13:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h105.6"
+      ]
+    ],
+    [
+      "flipflop12:Q",
+      "gate3:B",
+      "green",
+      [
+        "v0",
+        "h9.6",
+        "v86.4"
+      ]
+    ],
+    [
+      "flipflop13:Q",
+      "flipflop14:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop13:CLK",
+      "flipflop14:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h115.2"
+      ]
+    ],
+    [
+      "flipflop14:Q",
+      "flipflop15:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop14:Q",
+      "gate7:B",
+      "green",
+      [
+        "v0",
+        "h9.6",
+        "v96"
+      ]
+    ],
+    [
+      "gate7:OUT",
+      "gate3:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "gate8:OUT",
+      "gate7:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop15:Q",
+      "gate8:B",
+      "green",
+      [
+        "h9.6",
+        "v105.6",
+        "v0"
+      ]
+    ],
+    [
+      "flipflop16:D",
+      "flipflop15:Q",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flipflop15:CLK",
+      "flipflop14:CLK",
+      "green",
+      [
+        "v38.4",
+        "h-115.2"
+      ]
+    ],
+    [
+      "flipflop15:CLK",
+      "flipflop16:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h115.2"
+      ]
+    ],
+    [
+      "flipflop16:Q",
+      "flipflop1:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop16:CLK",
+      "flipflop1:CLK",
+      "green",
+      [
+        "h0",
+        "v38.4",
+        "h115.2"
+      ]
+    ],
+    [
+      "flipflop1:Q",
+      "gate8:A",
+      "green",
+      [
+        "v0",
+        "h9.6",
+        "v124.8"
+      ]
+    ],
+    [
+      "flipflop4:Q",
+      "flipflop5:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop3:Q",
+      "flipflop4:D",
+      "green",
+      [
+        "v0",
+        "h19.2"
+      ]
+    ],
+    [
+      "flipflop2:Q",
+      "flipflop3:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "mux1:OUT",
+      "flipflop2:D",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttin:CLK",
+      "flipflop2:CLK",
+      "green",
+      []
+    ],
+    [
+      "ttin:IN2",
+      "mux1:SEL",
+      "green",
+      []
+    ],
+    [
+      "gate3:OUT",
+      "gate1:B",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "gate17:OUT",
+      "gate20:B",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "gate20:A",
+      "gate19:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate1:A",
+      "gate20:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate2:OUT",
+      "gate17:B",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "gate14:OUT",
+      "gate17:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "gate15:OUT",
+      "gate19:B",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "gate19:A",
+      "gate16:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate2:B",
+      "gate4:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate2:A",
+      "gate5:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate14:B",
+      "gate6:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate14:A",
+      "gate9:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate15:B",
+      "gate10:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate15:A",
+      "gate11:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate16:B",
+      "gate12:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "gate16:A",
+      "gate13:OUT",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flipflop2:NOTQ",
+      "gate4:B",
+      "green",
+      [
+        "h6",
+        "v128.78"
+      ]
+    ],
+    [
+      "flipflop3:NOTQ",
+      "gate4:A",
+      "green",
+      [
+        "h5.36",
+        "v112.82"
+      ]
+    ],
+    [
+      "flipflop4:NOTQ",
+      "gate5:B",
+      "green",
+      [
+        "h6.43",
+        "v157.28"
+      ]
+    ],
+    [
+      "flipflop5:NOTQ",
+      "gate5:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flipflop7:NOTQ",
+      "gate6:B",
+      "green",
+      [
+        "h5.82",
+        "v120.1"
+      ]
+    ],
+    [
+      "flipflop6:NOTQ",
+      "gate6:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flipflop8:NOTQ",
+      "gate9:B",
+      "green",
+      [
+        "h2.02",
+        "v129.76"
+      ]
+    ],
+    [
+      "flipflop9:NOTQ",
+      "gate9:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flipflop10:NOTQ",
+      "gate10:B",
+      "green",
+      [
+        "h-0.06",
+        "v156.85"
+      ]
+    ],
+    [
+      "flipflop11:NOTQ",
+      "gate10:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flipflop12:NOTQ",
+      "gate11:B",
+      "green",
+      [
+        "h14.9",
+        "v144.34"
+      ]
+    ],
+    [
+      "flipflop13:NOTQ",
+      "gate11:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "flipflop14:NOTQ",
+      "gate12:B",
+      "green",
+      [
+        "h14.66",
+        "v168.69"
+      ]
+    ],
+    [
+      "flipflop15:NOTQ",
+      "gate12:A",
+      "green",
+      [
+        "h14.86",
+        "v152.25"
+      ]
+    ],
+    [
+      "flipflop16:NOTQ",
+      "gate13:B",
+      "green",
+      [
+        "h9.81",
+        "v159.25"
+      ]
+    ],
+    [
+      "flipflop1:NOTQ",
+      "gate13:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "mux1:B",
+      "green",
+      []
+    ],
+    [
+      "gate1:OUT",
+      "mux1:A",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "flipflop16:NOTQ",
+      "decL0:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop1:NOTQ",
+      "decL0:B",
+      "blue",
+      []
+    ],
+    [
+      "flipflop14:NOTQ",
+      "decH0:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop15:NOTQ",
+      "decH0:B",
+      "blue",
+      []
+    ],
+    [
+      "flipflop16:NOTQ",
+      "decL1:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop1:Q",
+      "decL1:B",
+      "blue",
+      []
+    ],
+    [
+      "flipflop14:NOTQ",
+      "decH1:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop15:Q",
+      "decH1:B",
+      "blue",
+      []
+    ],
+    [
+      "flipflop16:Q",
+      "decL2:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop1:NOTQ",
+      "decL2:B",
+      "blue",
+      []
+    ],
+    [
+      "flipflop14:Q",
+      "decH2:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop15:NOTQ",
+      "decH2:B",
+      "blue",
+      []
+    ],
+    [
+      "flipflop16:Q",
+      "decL3:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop1:Q",
+      "decL3:B",
+      "blue",
+      []
+    ],
+    [
+      "flipflop14:Q",
+      "decH3:A",
+      "blue",
+      []
+    ],
+    [
+      "flipflop15:Q",
+      "decH3:B",
+      "blue",
+      []
+    ],
+    [
+      "decH0:OUT",
+      "decM0:A",
+      "orange",
+      []
+    ],
+    [
+      "decL0:OUT",
+      "decM0:B",
+      "orange",
+      []
+    ],
+    [
+      "decH0:OUT",
+      "decM1:A",
+      "orange",
+      []
+    ],
+    [
+      "decL1:OUT",
+      "decM1:B",
+      "orange",
+      []
+    ],
+    [
+      "decH0:OUT",
+      "decM2:A",
+      "orange",
+      []
+    ],
+    [
+      "decL2:OUT",
+      "decM2:B",
+      "orange",
+      []
+    ],
+    [
+      "decH0:OUT",
+      "decM3:A",
+      "orange",
+      []
+    ],
+    [
+      "decL3:OUT",
+      "decM3:B",
+      "orange",
+      []
+    ],
+    [
+      "decH1:OUT",
+      "decM4:A",
+      "orange",
+      []
+    ],
+    [
+      "decL0:OUT",
+      "decM4:B",
+      "orange",
+      []
+    ],
+    [
+      "decH1:OUT",
+      "decM5:A",
+      "orange",
+      []
+    ],
+    [
+      "decL1:OUT",
+      "decM5:B",
+      "orange",
+      []
+    ],
+    [
+      "decH1:OUT",
+      "decM6:A",
+      "orange",
+      []
+    ],
+    [
+      "decL2:OUT",
+      "decM6:B",
+      "orange",
+      []
+    ],
+    [
+      "decH1:OUT",
+      "decM7:A",
+      "orange",
+      []
+    ],
+    [
+      "decL3:OUT",
+      "decM7:B",
+      "orange",
+      []
+    ],
+    [
+      "decH2:OUT",
+      "decM9:A",
+      "orange",
+      []
+    ],
+    [
+      "decL1:OUT",
+      "decM9:B",
+      "orange",
+      []
+    ],
+    [
+      "decH2:OUT",
+      "decM10:A",
+      "orange",
+      []
+    ],
+    [
+      "decL2:OUT",
+      "decM10:B",
+      "orange",
+      []
+    ],
+    [
+      "decH2:OUT",
+      "decM11:A",
+      "orange",
+      []
+    ],
+    [
+      "decL3:OUT",
+      "decM11:B",
+      "orange",
+      []
+    ],
+    [
+      "decH3:OUT",
+      "decM12:A",
+      "orange",
+      []
+    ],
+    [
+      "decL0:OUT",
+      "decM12:B",
+      "orange",
+      []
+    ],
+    [
+      "decH3:OUT",
+      "decM13:A",
+      "orange",
+      []
+    ],
+    [
+      "decL1:OUT",
+      "decM13:B",
+      "orange",
+      []
+    ],
+    [
+      "decH3:OUT",
+      "decM14:A",
+      "orange",
+      []
+    ],
+    [
+      "decL2:OUT",
+      "decM14:B",
+      "orange",
+      []
+    ],
+    [
+      "decH3:OUT",
+      "decM15:A",
+      "orange",
+      []
+    ],
+    [
+      "decL3:OUT",
+      "decM15:B",
+      "orange",
+      []
+    ],
+    [
+      "decM1:OUT",
+      "segA_or1:A",
+      "purple",
+      []
+    ],
+    [
+      "decM4:OUT",
+      "segA_or1:B",
+      "purple",
+      []
+    ],
+    [
+      "segA_or1:OUT",
+      "segA_or2:A",
+      "purple",
+      []
+    ],
+    [
+      "decM11:OUT",
+      "segA_or2:B",
+      "purple",
+      []
+    ],
+    [
+      "segA_or2:OUT",
+      "segA_or3:A",
+      "purple",
+      []
+    ],
+    [
+      "decM13:OUT",
+      "segA_or3:B",
+      "purple",
+      []
+    ],
+    [
+      "segA_or3:OUT",
+      "segA_not:IN",
+      "purple",
+      []
+    ],
+    [
+      "segA_not:OUT",
+      "ttout:OUT0",
+      "cyan",
+      []
+    ],
+    [
+      "decM5:OUT",
+      "segB_or1:A",
+      "purple",
+      []
+    ],
+    [
+      "decM6:OUT",
+      "segB_or1:B",
+      "purple",
+      []
+    ],
+    [
+      "segB_or1:OUT",
+      "segB_or2:A",
+      "purple",
+      []
+    ],
+    [
+      "decM11:OUT",
+      "segB_or2:B",
+      "purple",
+      []
+    ],
+    [
+      "segB_or2:OUT",
+      "segB_or3:A",
+      "purple",
+      []
+    ],
+    [
+      "decM12:OUT",
+      "segB_or3:B",
+      "purple",
+      []
+    ],
+    [
+      "segB_or3:OUT",
+      "segB_or4:A",
+      "purple",
+      []
+    ],
+    [
+      "decM14:OUT",
+      "segB_or4:B",
+      "purple",
+      []
+    ],
+    [
+      "segB_or4:OUT",
+      "segB_or5:A",
+      "purple",
+      []
+    ],
+    [
+      "decM15:OUT",
+      "segB_or5:B",
+      "purple",
+      []
+    ],
+    [
+      "segB_or5:OUT",
+      "segB_not:IN",
+      "purple",
+      []
+    ],
+    [
+      "segB_not:OUT",
+      "ttout:OUT1",
+      "cyan",
+      []
+    ],
+    [
+      "decM2:OUT",
+      "segC_or1:A",
+      "purple",
+      []
+    ],
+    [
+      "decM12:OUT",
+      "segC_or1:B",
+      "purple",
+      []
+    ],
+    [
+      "segC_or1:OUT",
+      "segC_or2:A",
+      "purple",
+      []
+    ],
+    [
+      "decM14:OUT",
+      "segC_or2:B",
+      "purple",
+      []
+    ],
+    [
+      "segC_or2:OUT",
+      "segC_or3:A",
+      "purple",
+      []
+    ],
+    [
+      "decM15:OUT",
+      "segC_or3:B",
+      "purple",
+      []
+    ],
+    [
+      "segC_or3:OUT",
+      "segC_not:IN",
+      "purple",
+      []
+    ],
+    [
+      "segC_not:OUT",
+      "ttout:OUT2",
+      "cyan",
+      []
+    ],
+    [
+      "decM1:OUT",
+      "segD_or1:A",
+      "purple",
+      []
+    ],
+    [
+      "decM4:OUT",
+      "segD_or1:B",
+      "purple",
+      []
+    ],
+    [
+      "segD_or1:OUT",
+      "segD_or2:A",
+      "purple",
+      []
+    ],
+    [
+      "decM7:OUT",
+      "segD_or2:B",
+      "purple",
+      []
+    ],
+    [
+      "segD_or2:OUT",
+      "segD_or3:A",
+      "purple",
+      []
+    ],
+    [
+      "decM10:OUT",
+      "segD_or3:B",
+      "purple",
+      []
+    ],
+    [
+      "segD_or3:OUT",
+      "segD_or4:A",
+      "purple",
+      []
+    ],
+    [
+      "decM15:OUT",
+      "segD_or4:B",
+      "purple",
+      []
+    ],
+    [
+      "segD_or4:OUT",
+      "segD_not:IN",
+      "purple",
+      []
+    ],
+    [
+      "segD_not:OUT",
+      "ttout:OUT3",
+      "cyan",
+      []
+    ],
+    [
+      "decM1:OUT",
+      "segE_or1:A",
+      "purple",
+      []
+    ],
+    [
+      "decM3:OUT",
+      "segE_or1:B",
+      "purple",
+      []
+    ],
+    [
+      "segE_or1:OUT",
+      "segE_or2:A",
+      "purple",
+      []
+    ],
+    [
+      "decM4:OUT",
+      "segE_or2:B",
+      "purple",
+      []
+    ],
+    [
+      "segE_or2:OUT",
+      "segE_or3:A",
+      "purple",
+      []
+    ],
+    [
+      "decM5:OUT",
+      "segE_or3:B",
+      "purple",
+      []
+    ],
+    [
+      "segE_or3:OUT",
+      "segE_or4:A",
+      "purple",
+      []
+    ],
+    [
+      "decM7:OUT",
+      "segE_or4:B",
+      "purple",
+      []
+    ],
+    [
+      "segE_or4:OUT",
+      "segE_or5:A",
+      "purple",
+      []
+    ],
+    [
+      "decM9:OUT",
+      "segE_or5:B",
+      "purple",
+      []
+    ],
+    [
+      "segE_or5:OUT",
+      "segE_not:IN",
+      "purple",
+      []
+    ],
+    [
+      "segE_not:OUT",
+      "ttout:OUT4",
+      "cyan",
+      []
+    ],
+    [
+      "decM1:OUT",
+      "segF_or1:A",
+      "purple",
+      []
+    ],
+    [
+      "decM2:OUT",
+      "segF_or1:B",
+      "purple",
+      []
+    ],
+    [
+      "segF_or1:OUT",
+      "segF_or2:A",
+      "purple",
+      []
+    ],
+    [
+      "decM3:OUT",
+      "segF_or2:B",
+      "purple",
+      []
+    ],
+    [
+      "segF_or2:OUT",
+      "segF_or3:A",
+      "purple",
+      []
+    ],
+    [
+      "decM7:OUT",
+      "segF_or3:B",
+      "purple",
+      []
+    ],
+    [
+      "segF_or3:OUT",
+      "segF_or4:A",
+      "purple",
+      []
+    ],
+    [
+      "decM13:OUT",
+      "segF_or4:B",
+      "purple",
+      []
+    ],
+    [
+      "segF_or4:OUT",
+      "segF_not:IN",
+      "purple",
+      []
+    ],
+    [
+      "segF_not:OUT",
+      "ttout:OUT5",
+      "cyan",
+      []
+    ],
+    [
+      "decM0:OUT",
+      "segG_or1:A",
+      "purple",
+      []
+    ],
+    [
+      "decM1:OUT",
+      "segG_or1:B",
+      "purple",
+      []
+    ],
+    [
+      "segG_or1:OUT",
+      "segG_or2:A",
+      "purple",
+      []
+    ],
+    [
+      "decM7:OUT",
+      "segG_or2:B",
+      "purple",
+      []
+    ],
+    [
+      "segG_or2:OUT",
+      "segG_or3:A",
+      "purple",
+      []
+    ],
+    [
+      "decM12:OUT",
+      "segG_or3:B",
+      "purple",
+      []
+    ],
+    [
+      "segG_or3:OUT",
+      "segG_not:IN",
+      "purple",
+      []
+    ],
+    [
+      "segG_not:OUT",
+      "ttout:OUT6",
+      "cyan",
+      []
+    ],
+    [
+      "pwr4:GND",
+      "ttout:OUT7",
+      "black",
+      []
+    ]
+  ]
+}
