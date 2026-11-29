@@ -1,0 +1,9 @@
+{
+  "app": "custom_gds action",
+  "repo": "https://github.com/Low-Power-Circuits-IoT-Systems-Group/ttsky26d_analog_compute",
+  "commit": "b7fb0a915687cccad01b7087bbe94b4d5e12023c",
+  "workflow_url": "https://github.com/Low-Power-Circuits-IoT-Systems-Group/ttsky26d_analog_compute/actions/runs/46319417601",
+  "project_id": 6089,
+  "sort_id": 1795991686905,
+  "analog": true
+}
