@@ -3,7 +3,7 @@ project:
   title:        "Scheme-79: the 1979 MIT Lisp chip"      # Project title
   author:       "Stanislav Sedov"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "The SCHEME-79 chip of MIT AI Memo 559, which evaluates S-code and collects its garbage; RP2350 serves its list memory"      # One line description of what your project does
+  description:  "The SCHEME-79 chip of MIT AI Lab, which evaluates S-code and performs GC; the demoboard's RP2350 acts as its memory"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
