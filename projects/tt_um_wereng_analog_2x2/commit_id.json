@@ -1,8 +1,8 @@
 {
   "app": "custom_gds action",
   "repo": "https://github.com/EUB-RN/TT_template",
-  "commit": "fc94edb19b40c66bd01471084a4b52927b485680",
-  "workflow_url": "https://github.com/EUB-RN/TT_template/actions/runs/46163148126",
+  "commit": "c38b3ffc03a94b5d0ba97f10791578e0692b52df",
+  "workflow_url": "https://github.com/EUB-RN/TT_template/actions/runs/46187631370",
   "project_id": 6217,
   "sort_id": 1795779977232,
   "analog": true
