@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-The origin or the rings change with the input bits from 5 to 7. The functionality fo bits 0 and 1 is the same as temaplate.
+This is a simple multiplier with two signed 4 bits numbers (a and b) and gives the product of a and b, with sign.
 
 ## How to test
 
-Play with different values of bits from 5 to 7 on the inputs
+Introduce random numbers on the 'a' and 'b' inputs (two's complement for negative ones) and show the answer on 'out' pins.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Use DIP switches on the 'a' and 'b' inputs, and leds on 'out' pins to show the answer.
