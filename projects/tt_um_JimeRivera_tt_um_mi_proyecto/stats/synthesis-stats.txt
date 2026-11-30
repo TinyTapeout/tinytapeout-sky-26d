@@ -1,0 +1,30 @@
+107. Printing statistics.
+
+=== tt_um_JimeRivera_tt_um_mi_proyecto ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       21        - wires
+       56        - wire bits
+       12        - public wires
+       47        - public wire bits
+        8        - ports
+       43        - port bits
+       37  248.989 cells
+        2   15.014   sky130_fd_sc_hd__and2_2
+        1    7.507   sky130_fd_sc_hd__and3_2
+        1   12.512   sky130_fd_sc_hd__and4bb_2
+        7   35.034   sky130_fd_sc_hd__buf_2
+       12   45.043   sky130_fd_sc_hd__conb_1
+        3   63.811   sky130_fd_sc_hd__dfxtp_2
+        3   11.261   sky130_fd_sc_hd__inv_2
+        1    6.256   sky130_fd_sc_hd__nand2_2
+        3   18.768   sky130_fd_sc_hd__nor2_2
+        1    10.01   sky130_fd_sc_hd__o211a_2
+        2   15.014   sky130_fd_sc_hd__or3_2
+        1    8.758   sky130_fd_sc_hd__or4_2
+
+   Chip area for module '\tt_um_JimeRivera_tt_um_mi_proyecto': 248.988800
+     of which used for sequential elements: 63.811200 (25.63%)
+
