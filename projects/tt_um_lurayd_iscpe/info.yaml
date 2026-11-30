@@ -1,0 +1,56 @@
+# Tiny Tapeout project information
+project:
+  title:        "In-Situ Self-Configuring Protocol Engine"
+  author:       "Luis Gonzalez"
+  discord:      ""
+  description:  "CPU-less hardware serial protocol learner, structural mask decoder, zero-gap mimicker, transponder, and fuzzer"
+  language:     "Verilog"
+  clock_hz:     50000000
+
+  # How many tiles your design occupies? A single tile is about 167x108 uM.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_lurayd_iscpe"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "HOST_DIN0"
+  ui[1]: "HOST_DIN1"
+  ui[2]: "HOST_DIN2"
+  ui[3]: "HOST_DIN3"
+  ui[4]: "HOST_DIN4"
+  ui[5]: "HOST_DIN5"
+  ui[6]: "HOST_DIN6"
+  ui[7]: "HOST_DIN7"
+
+  # Outputs
+  uo[0]: "HOST_DOUT0"
+  uo[1]: "HOST_DOUT1"
+  uo[2]: "HOST_DOUT2"
+  uo[3]: "HOST_DOUT3"
+  uo[4]: "HOST_DOUT4"
+  uo[5]: "HOST_DOUT5"
+  uo[6]: "HOST_DOUT6"
+  uo[7]: "HOST_DOUT7"
+
+  # Bidirectional pins
+  uio[0]: "WIRE_DATA"
+  uio[1]: "WIRE_AUX"
+  uio[2]: "HOST_WR"
+  uio[3]: "HOST_CMD"
+  uio[4]: "LEARN_DONE"
+  uio[5]: "RX_VALID"
+  uio[6]: "ERR_FLAG"
+  uio[7]: "TX_READY"
+
+# Do not change!
+yaml_version: 6
