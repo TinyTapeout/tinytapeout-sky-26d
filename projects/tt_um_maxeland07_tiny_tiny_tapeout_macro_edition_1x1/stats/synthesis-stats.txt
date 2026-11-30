@@ -1,0 +1,51 @@
+118. Printing statistics.
+
+=== tt_um_maxeland07_tiny_tiny_tapeout_macro_edition_1x1 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      213        - wires
+      248        - wire bits
+      108        - public wires
+      143        - public wire bits
+        8        - ports
+       43        - port bits
+      200  2.4E+03 cells
+        1        -   mode_counter
+        1        -   mode_lfsr
+        1        -   mode_scanner
+        1        -   mode_synth
+        3   26.275   sky130_fd_sc_hd__a21o_2
+        9   78.826   sky130_fd_sc_hd__a21oi_2
+        6   67.565   sky130_fd_sc_hd__a221o_2
+        1   15.014   sky130_fd_sc_hd__a221oi_2
+       10  100.096   sky130_fd_sc_hd__a22o_2
+        6    52.55   sky130_fd_sc_hd__a31o_2
+       13   97.594   sky130_fd_sc_hd__and2_2
+        3   26.275   sky130_fd_sc_hd__and2b_2
+        7    52.55   sky130_fd_sc_hd__and3_2
+        6   60.058   sky130_fd_sc_hd__and3b_2
+        5   50.048   sky130_fd_sc_hd__and4_2
+        6   30.029   sky130_fd_sc_hd__buf_2
+       10   37.536   sky130_fd_sc_hd__conb_1
+       59 1.25E+03   sky130_fd_sc_hd__dfxtp_2
+        4   15.014   sky130_fd_sc_hd__inv_2
+        4   25.024   sky130_fd_sc_hd__nand2_2
+        8   50.048   sky130_fd_sc_hd__nor2_2
+        5   43.792   sky130_fd_sc_hd__o21a_2
+        9   78.826   sky130_fd_sc_hd__o21ai_2
+       16  160.154   sky130_fd_sc_hd__o22a_2
+        2   12.512   sky130_fd_sc_hd__or2_2
+        1   12.512   sky130_fd_sc_hd__or4bb_2
+        2   32.531   sky130_fd_sc_hd__xnor2_2
+        1   16.266   sky130_fd_sc_hd__xor2_2
+
+   Area for cell type \mode_synth is unknown!
+   Area for cell type \mode_counter is unknown!
+   Area for cell type \mode_scanner is unknown!
+   Area for cell type \mode_lfsr is unknown!
+
+   Chip area for module '\tt_um_maxeland07_tiny_tiny_tapeout_macro_edition_1x1': 2396.048000
+     of which used for sequential elements: 1254.953600 (52.38%)
+
