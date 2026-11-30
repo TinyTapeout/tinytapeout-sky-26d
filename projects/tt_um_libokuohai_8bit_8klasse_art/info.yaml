@@ -1,0 +1,39 @@
+project:
+  title: "8-bit für die 8. Klasse"
+  author: "Aaron Libokuohai Bovensiepen"
+  discord: ""
+  description: "A physical three-line inscription made from SKY130 met4 polygons."
+  language: "Verilog"
+  clock_hz: 0
+  tiles: "1x1"
+  top_module: "tt_um_libokuohai_8bit_8klasse_art"
+  source_files:
+    - "project.v"
+
+pinout:
+  ui[0]: "Unused input (art-only)"
+  ui[1]: "Unused input (art-only)"
+  ui[2]: "Unused input (art-only)"
+  ui[3]: "Unused input (art-only)"
+  ui[4]: "Unused input (art-only)"
+  ui[5]: "Unused input (art-only)"
+  ui[6]: "Unused input (art-only)"
+  ui[7]: "Unused input (art-only)"
+  uo[0]: "Constant 0 (art-only)"
+  uo[1]: "Constant 0 (art-only)"
+  uo[2]: "Constant 0 (art-only)"
+  uo[3]: "Constant 0 (art-only)"
+  uo[4]: "Constant 0 (art-only)"
+  uo[5]: "Constant 0 (art-only)"
+  uo[6]: "Constant 0 (art-only)"
+  uo[7]: "Constant 0 (art-only)"
+  uio[0]: "Unused; high impedance"
+  uio[1]: "Unused; high impedance"
+  uio[2]: "Unused; high impedance"
+  uio[3]: "Unused; high impedance"
+  uio[4]: "Unused; high impedance"
+  uio[5]: "Unused; high impedance"
+  uio[6]: "Unused; high impedance"
+  uio[7]: "Unused; high impedance"
+
+yaml_version: 6
