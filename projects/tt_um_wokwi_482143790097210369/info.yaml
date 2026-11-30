@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: "480322340882234369" # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title: "ProjectoBase" # Project title
+  wokwi_id: "482143790097210369" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title: "Motor" # Project title
   author: "Carlos España" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "Prueba" # One line description of what your project does
+  description: "Control de Estado de un motor " # One line description of what your project does
   language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
 
@@ -17,18 +17,18 @@ pinout:
   # Inputs
   ui[0]: "Start"
   ui[1]: "Stop"
-  ui[2]: "Clockwise"
-  ui[3]: "Counterclockwise"
-  ui[4]: ""
+  ui[2]: "Emergency"
+  ui[3]: "DirA"
+  ui[4]: "DirB"
   ui[5]: ""
   ui[6]: ""
   ui[7]: ""
 
   # Outputs
-  uo[0]: "Estado"
-  uo[1]: "Sentido"
-  uo[2]: ""
-  uo[3]: ""
+  uo[0]: "Seguridad"
+  uo[1]: "MotorA"
+  uo[2]: "MotorB"
+  uo[3]: "Fallo"
   uo[4]: ""
   uo[5]: ""
   uo[6]: ""
