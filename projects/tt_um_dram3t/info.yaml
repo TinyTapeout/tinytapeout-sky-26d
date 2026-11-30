@@ -1,0 +1,40 @@
+# Tiny Tapeout project information
+project:
+  title:        "3T gain cell DRAM"
+  author:       "Greg Davill"
+  discord:      "greg.hashtag.9468"
+  description:  "1 kbit (32x32) all-NMOS 3T gain cell DRAM with refresh, retention test engine and scope demo"
+  language:     "Verilog"
+  clock_hz:     50000000
+  tiles: "1x1"
+  top_module:  "tt_um_dram3t"
+  source_files:
+    - "tt_um_dram3t.v"
+
+pinout:
+  ui[0]: "wdata[0]"
+  ui[1]: "wdata[1]"
+  ui[2]: "wdata[2]"
+  ui[3]: "wdata[3]"
+  ui[4]: "wdata[4]"
+  ui[5]: "wdata[5]"
+  ui[6]: "wdata[6]"
+  ui[7]: "wdata[7]"
+  uo[0]: "rdata[0] (addressed register)"
+  uo[1]: "rdata[1] (addressed register)"
+  uo[2]: "rdata[2] (addressed register)"
+  uo[3]: "rdata[3] (addressed register)"
+  uo[4]: "rdata[4] (addressed register)"
+  uo[5]: "rdata[5] (addressed register)"
+  uo[6]: "rdata[6] (addressed register)"
+  uo[7]: "rdata[7] (addressed register)"
+  uio[0]: "addr[0]"
+  uio[1]: "addr[1]"
+  uio[2]: "addr[2]"
+  uio[3]: "addr[3]"
+  uio[4]: "write strobe"
+  uio[5]: "N/C"
+  uio[6]: "busy"
+  uio[7]: "trigger"
+
+yaml_version: 6
